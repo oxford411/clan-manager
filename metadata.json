@@ -1,0 +1,5 @@
+{
+  "name": "Clan Manager",
+  "description": "레이드 조직, 포인트 추적, 투표 및 멤버 관리를 위한 종합 클랜 관리 시스템입니다.",
+  "requestFramePermissions": []
+}
